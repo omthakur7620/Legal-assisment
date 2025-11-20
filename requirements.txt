@@ -1,0 +1,6 @@
+pandas>=2.2.3
+numpy>=2.0.0
+sentence-transformers>=2.7.0
+faiss-cpu>=1.8.0
+groq>=0.4.2
+python-dotenv>=1.0.0
